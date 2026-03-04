@@ -14,8 +14,15 @@ public partial class MainView : UserControl
     public MainView()
     {
         InitializeComponent();
-        MediaPlayer.Source = new UriSource(VideoUrl);
+       
     }
 
-   
+    private async void MediaPlayer_OnLoaded(object? sender, RoutedEventArgs e)
+    {
+        MediaPlayer.Source = new UriSource(VideoUrl);
+        await Task.Delay(100);
+        MediaPlayer.PlayPauseCommand.Execute(null); // pause
+        await Task.Delay(50);
+        MediaPlayer.PlayPauseCommand.Execute(null); // play
+    }
 }
