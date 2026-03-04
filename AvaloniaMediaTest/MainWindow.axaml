@@ -1,0 +1,17 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="using:AvaloniaMediaTest"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="AvaloniaMediaTest.MainWindow"
+        Title="Avalonia Media Player"
+        Width="800" Height="450">
+
+    <!--
+        MainView is shared between the desktop window (here) and DRM single-view mode
+        (set via ISingleViewApplicationLifetime in App.axaml.cs).
+    -->
+    <local:MainView />
+
+</Window>
