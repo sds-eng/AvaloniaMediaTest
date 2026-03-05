@@ -2,13 +2,15 @@
              xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
              xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
              xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:avaloniaMediaTest="clr-namespace:AvaloniaMediaTest"
              mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
-             x:Class="AvaloniaMediaTest.MainView">
+             x:Class="AvaloniaMediaTest.MainView"
+             x:DataType="avaloniaMediaTest:Model">
 
     <!--
         MediaPlayerControl: full-featured player UI (play/pause, seek, volume).
         Source is set in code-behind. Works in both desktop and DRM modes.
     -->
-    <MediaPlayerControl x:Name="MediaPlayer" LoadedBehavior="AutoPlay" />
+    <MediaPlayerControl x:Name="MediaPlayer" LoadedBehavior="AutoPlay" Source="{Binding Source}" />
 
 </UserControl>
